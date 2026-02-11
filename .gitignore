@@ -1,0 +1,22 @@
+# Python virtual environments
+venv/
+.venv/
+tts_env/
+env/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# OS
+.DS_Store
+
+# Large binaries
+*.so
+*.pyd
+*.dll
+
+# Audio files
+*.wav 
+
+finetune/preprocessed_dataset
